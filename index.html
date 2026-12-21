@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AM Logistics | Import &amp; Export via Mombasa, Mogadishu &amp; Bosaso Ports</title>
+  <meta name="description" content="AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals, and worldwide shipping. The local expert for the Kenya and Somali markets.">
+  <link rel="canonical" href="https://logistics.am-internationalgroup.com/">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AM Logistics">
+  <meta property="og:title" content="AM Logistics | Import &amp; Export via Mombasa, Mogadishu &amp; Bosaso">
+  <meta property="og:description" content="Import & export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals and worldwide shipping.">
+  <meta property="og:url" content="https://logistics.am-internationalgroup.com/">
+  <meta property="og:image" content="https://logistics.am-internationalgroup.com/logistics-logo.webp">
+  <meta property="og:image:alt" content="AM Logistics logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AM Logistics | Import &amp; Export via Mombasa, Mogadishu &amp; Bosaso">
+  <meta name="twitter:description" content="Import & export worldwide — the local expert for the Kenya and Somali markets.">
+  <meta name="twitter:image" content="https://logistics.am-internationalgroup.com/logistics-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/logistics-logo.webp">
+  <link rel="apple-touch-icon" href="/logistics-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* Ports */
+    .port-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    .port {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .port:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .port-country {
+      display: inline-block;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      background: var(--burgundy);
+      color: var(--silver-light);
+      border-radius: 2px;
+      margin-bottom: 1rem;
+    }
+    .port-name {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      line-height: 1.1;
+      color: var(--silver-light);
+      margin: 0 0 0.8rem;
+    }
+    .port p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Challenges & Solutions */
+    .challenges {
+      border: 1px solid var(--line);
+      background: var(--ink);
+    }
+    .challenge {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px solid var(--line);
+    }
+    .challenge:last-child { border-bottom: none; }
+    .challenge > div {
+      padding: 1.7rem 1.8rem;
+    }
+    .challenge > div:first-child {
+      background: rgba(76, 15, 26, 0.18);
+      border-right: 1px solid var(--line);
+    }
+    .challenge-label {
+      display: inline-block;
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 0.7rem;
+    }
+    .challenge > div:first-child .challenge-label { color: #c97d8c; }
+    .challenge h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      line-height: 1.2;
+      margin: 0 0 0.6rem;
+    }
+    .challenge p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Worldwide section */
+    .worldwide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.5rem 4rem;
+      margin-top: 2.5rem;
+    }
+    .worldwide-block h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--silver-light);
+      margin: 0 0 0.7rem;
+      line-height: 1.2;
+    }
+    .worldwide-block p {
+      color: var(--text-muted);
+      margin: 0 0 1rem;
+      font-size: 0.98rem;
+    }
+
+    .worldwide-list {
+      margin: 2.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.7rem 2.5rem;
+      border-top: 1px solid var(--line);
+      padding-top: 2rem;
+    }
+    .worldwide-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .worldwide-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Truck band (before form) */
+    .truck-band {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--charcoal);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      min-height: 480px;
+    }
+    .truck-band-media {
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+    .truck-band-media img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.6);
+    }
+    .truck-band-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(3rem, 6vw, 5rem) clamp(2rem, 5vw, 4.5rem);
+    }
+    .truck-band-copy h2 {
+      font-size: clamp(2rem, 3.2vw, 2.8rem);
+      margin-bottom: 1rem;
+    }
+    .truck-band-copy p {
+      color: var(--text-muted);
+      max-width: 32rem;
+      margin-bottom: 0.9rem;
+    }
+    .truck-band-copy p:last-of-type { margin-bottom: 0; }
+
+    @media (max-width: 1024px) {
+      .port-grid { grid-template-columns: 1fr; }
+      .worldwide-grid,
+      .worldwide-list { grid-template-columns: 1fr; }
+      .truck-band {
+        grid-template-columns: 1fr;
+        min-height: 0;
+      }
+      .truck-band-media { min-height: 320px; position: relative; }
+      .truck-band-media img { position: relative; }
+    }
+    @media (max-width: 720px) {
+      .challenge { grid-template-columns: 1fr; }
+      .challenge > div:first-child {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+      .challenge > div { padding: 1.4rem 1.4rem; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1725348626563-0c27c7914f08?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FreightForwarder",
+    "name": "AM Logistics",
+    "url": "https://logistics.am-internationalgroup.com/",
+    "logo": "https://logistics.am-internationalgroup.com/logistics-logo.webp",
+    "description": "AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals and worldwide shipping.",
+    "email": "info@am-internationalgroup.com",
+    "telephone": "+44 7943 146345",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hawkins Road",
+      "addressLocality": "London",
+      "postalCode": "NW10 9DF",
+      "addressCountry": "GB"
+    },
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "AM International Group",
+      "url": "https://am-internationalgroup.com/"
+    },
+    "areaServed": [
+      { "@type": "Country", "name": "Kenya" },
+      { "@type": "Country", "name": "Somalia" }
+    ],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Import Clearance — Mombasa" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Import Clearance — Mogadishu" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Import Clearance — Bosaso" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Export Documentation & Approvals" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Worldwide Shipping" } }
+    ]
+  }
+  </script>
+</head>
+<body class="has-hero logistics-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="AM Logistics — home">
+        <img class="brand-mark" src="/logistics-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Logistics</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home" data-section="home">Home</a></li>
+          <li><a class="nav-link" href="#about" data-section="about">About</a></li>
+          <li><a class="nav-link" href="#ports" data-section="ports">Ports</a></li>
+          <li><a class="nav-link" href="#challenges" data-section="challenges">Challenges</a></li>
+          <li><a class="nav-link" href="#worldwide" data-section="worldwide">Worldwide</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact" data-section="contact">Ship with Us</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1725348626563-0c27c7914f08?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Logistics &middot; A Division of AM International Group</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Mombasa.</span>
+            <span class="line line-accent">Mogadishu. Bosaso.</span>
+            <span class="line">We Move the World Through Africa.</span>
+          </h1>
+          <p class="hero-lead">AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports &mdash; documentation, customs, approvals and worldwide shipping. The local expert for the Kenya and Somali markets.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#ports">Our Ports</a>
+            <a class="btn btn-outline" href="#contact">Ship with Us</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/logistics-logo.webp" width="720" height="851" alt="AM Logistics logo">
+          </div>
+          <figcaption>Import &middot; Export &middot; Clear</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Mombasa Port</span><span>Mogadishu Port</span><span>Bosaso Port</span><span>Import</span><span>Export</span><span>Customs</span><span>Documentation</span><span>Worldwide Shipping</span>
+        <span>Mombasa Port</span><span>Mogadishu Port</span><span>Bosaso Port</span><span>Import</span><span>Export</span><span>Customs</span><span>Documentation</span><span>Worldwide Shipping</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Shipping containers stacked at a port">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Ports served</span>
+            <span class="plate-number">03</span>
+            <span class="plate-label">Mombasa &middot; Mogadishu &middot; Bosaso</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About AM Logistics</p>
+          <h2 id="about-title" class="section-title">The local expert for the <em>Kenya and Somali</em> markets.</h2>
+          <p class="lead">We do import and export help for Mombasa port, Mogadishu port and Bosaso port. Businesses who are new to the Kenya and Somali market will need a local expert &mdash; and that is us, because the bureaucracy here is like nothing else in the world.</p>
+          <p>From the first document to the final delivery, we handle the whole journey. We know the port officials, the customs procedures and the shortcuts that only come from being based here. If your goods need to come into East Africa or go out of it, we make it happen.</p>
+
+          <ul class="pillars" aria-label="What AM Logistics does">
+            <li>Import</li>
+            <li>Export</li>
+            <li>Customs</li>
+            <li>Documentation</li>
+            <li>Worldwide</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the logistics team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTS ============ -->
+    <section class="section divisions" id="ports" aria-labelledby="ports-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Ports We Serve</p>
+          <h2 id="ports-title" class="section-title">Three ports, <em>one trusted partner</em>.</h2>
+          <p class="section-intro">We handle import and export through three major East African ports &mdash; each with its own officials, procedures and rhythms.</p>
+        </header>
+
+        <div class="port-grid" data-reveal>
+
+          <article class="port">
+            <span class="port-country">Kenya</span>
+            <h3 class="port-name">Mombasa</h3>
+            <p>The largest port in East Africa and the main gateway for Kenya, Uganda, Rwanda, South Sudan and eastern DR Congo. We clear imports and exports here daily &mdash; documentation, customs, and inland transport to your door.</p>
+          </article>
+
+          <article class="port">
+            <span class="port-country">Somalia</span>
+            <h3 class="port-name">Mogadishu</h3>
+            <p>The capital port and main hub for southern Somalia. We work with local officials and port leaders to keep cargo moving &mdash; from vessel discharge through clearance and delivery across the region.</p>
+          </article>
+
+          <article class="port">
+            <span class="port-country">Somalia</span>
+            <h3 class="port-name">Bosaso</h3>
+            <p>The busiest port in Puntland and the gateway for northern Somalia. Our local knowledge and relationships here mean fewer delays, cleaner paperwork and faster clearance for your goods.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHALLENGES & SOLUTIONS ============ -->
+    <section class="section about" id="challenges" aria-labelledby="challenges-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Challenges &amp; Solutions</p>
+          <h2 id="challenges-title" class="section-title">The bureaucracy is like <em>nothing else</em>. We handle it.</h2>
+          <p class="section-intro">The Kenya and Somali markets are complex &mdash; but they are not hard when you know the process. Here are the challenges businesses face, and how we solve them.</p>
+        </header>
+
+        <div class="challenges" data-reveal>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>Documentation &amp; paperwork</h3>
+              <p>Bills of lading, certificates of origin, invoices, packing lists, permits &mdash; one missing document can stop your entire shipment at the port.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>We prepare everything in advance</h3>
+              <p>We prepare, verify and submit every document before your cargo arrives &mdash; so there are no surprises, no last-minute hold-ups, and no costly re-submissions.</p>
+            </div>
+          </div>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>Port bureaucracy &amp; approvals</h3>
+              <p>Getting your shipment approved can feel impossible if you do not know the right people, the right sequence and the right offices.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>We work with port leaders</h3>
+              <p>We work closely with port leaders at all three ports to ensure your cargo is processed smoothly. Those relationships took years to build &mdash; you benefit from day one.</p>
+            </div>
+          </div>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>Customs valuation &amp; duty</h3>
+              <p>Incorrect classification, under- or over-valuation, and surprise duty demands cause expensive re-assessments and delays.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>Correct the first time</h3>
+              <p>We handle classification, valuation and duty properly at submission &mdash; no re-assessments, no penalties, no surprise costs on arrival.</p>
+            </div>
+          </div>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>Regulatory compliance &amp; permits</h3>
+              <p>Every product has its own permits, standards and clearances &mdash; and the ones nobody warns you about are the ones that hurt.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>We manage permits on your behalf</h3>
+              <p>We identify the permits your goods need, apply for them, and manage the clearances end-to-end &mdash; including the regulatory hurdles you did not know existed.</p>
+            </div>
+          </div>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>Not knowing who to trust</h3>
+              <p>In a market full of brokers, agents and middlemen, it can be hard to know who is actually going to deliver &mdash; and who will disappear with your deposit.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>We are local, accountable, and part of a group</h3>
+              <p>We are based here, connected here, and backed by AM International Group. You deal with us &mdash; not a stranger &mdash; and every promise is on record.</p>
+            </div>
+          </div>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>Inland transport from port</h3>
+              <p>Clearing your cargo is only half the job &mdash; getting it from the port to your warehouse or customer is the other half.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>Port to door, arranged by us</h3>
+              <p>We arrange trucks, paperwork and delivery &mdash; from vessel discharge to your final destination, with updates at every stage.</p>
+            </div>
+          </div>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>Cargo security &amp; tracking</h3>
+              <p>Once goods leave your sight, you want to know they are safe &mdash; and where they are &mdash; at every stage.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>We track every shipment</h3>
+              <p>We track every shipment from origin to destination and keep you updated at every stage &mdash; no chasing, no guessing, no surprise.</p>
+            </div>
+          </div>
+
+          <div class="challenge">
+            <div>
+              <span class="challenge-label">Challenge</span>
+              <h3>New to the Kenya &amp; Somali market</h3>
+              <p>If this is your first time importing or exporting here, the process can feel overwhelming &mdash; every step is new and every mistake is expensive.</p>
+            </div>
+            <div>
+              <span class="challenge-label">Our solution</span>
+              <h3>We hold your hand through it</h3>
+              <p>We guide you through the entire process, from your first shipment to a supply line that runs on its own. The bureaucracy here is like nothing else in the world &mdash; and that is exactly why you need us.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHIPMENT APPROVAL ============ -->
+    <section class="section divisions" id="approval" aria-labelledby="approval-title">
+      <div class="container about-grid">
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Getting Your Shipment Approved</p>
+          <h2 id="approval-title" class="section-title">We work with <em>port leaders</em>.</h2>
+          <p class="lead">Getting your shipment approved is where most shipments fail. We make sure yours does not.</p>
+          <p>We work closely with port leaders at Mombasa, Mogadishu and Bosaso to ensure your cargo is processed smoothly. We ensure the right documentation and handle all hurdles on your behalf &mdash; from the first submission through to final release.</p>
+          <p>The result is simple: your cargo gets through, faster, with fewer problems, and you do not have to chase a single official or fill in a single form.</p>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Shipment stuck?</p>
+            <a href="#contact">Let us help</a>
+          </div>
+        </div>
+
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1774891937400-b5e32f719fae?q=80&w=737&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Port operations and shipping approval">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Port leaders</span>
+            <span class="plate-number">24/7</span>
+            <span class="plate-label">On your behalf</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORLDWIDE ============ -->
+    <section class="section about" id="worldwide" aria-labelledby="worldwide-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Worldwide Import &amp; Export</p>
+          <h2 id="worldwide-title" class="section-title">We export worldwide. <em>We import worldwide.</em></h2>
+          <p class="section-intro">Whether you are a new business or an experienced trader, we ensure your supply lines run smoothly. From Mombasa to Mogadishu to Bosaso &mdash; and from any port in the world to any of them.</p>
+        </header>
+
+        <div class="worldwide-grid" data-reveal>
+
+          <div class="worldwide-block">
+            <h3>If you are new to the Kenya or Somali market</h3>
+            <p>You need a local expert &mdash; and that is us. The bureaucracy here is like nothing else in the world, and the cost of getting it wrong is high. We guide you through the entire process, from your first shipment to a supply line that runs on its own.</p>
+            <p>We will show you how it works, what to watch for, and where the shortcuts are. No middlemen, no jargon, no surprises.</p>
+          </div>
+
+          <div class="worldwide-block">
+            <h3>If you are an experienced trader</h3>
+            <p>You do not need hand-holding &mdash; you need a partner who can move faster. We plug straight into your existing supply chain, handle the local details, and let your team focus on the bigger picture.</p>
+            <p>We are the on-the-ground expert you call when you need something cleared, shipped, or fixed &mdash; without adding another layer of bureaucracy.</p>
+          </div>
+
+          <div class="worldwide-block">
+            <h3>What we handle</h3>
+            <p>Every shipment starts with a conversation. Tell us what you need to move, where it is going, and when it needs to get there. We will tell you exactly what it will take &mdash; the permits, the timelines, the costs, the risks &mdash; and then we make it happen.</p>
+            <p>That is the difference between a broker and a partner. We do not just move your goods &mdash; we make sure they actually get there.</p>
+          </div>
+
+          <div class="worldwide-block">
+            <h3>Where we operate</h3>
+            <p>We are based in Kenya and Somalia, and we are connected to shipping lines, customs authorities, hauliers, warehouses and inspection bodies across the region. Our network is our advantage &mdash; and it is yours when you work with us.</p>
+            <p>Wherever your cargo needs to go, we have a route, a partner and a plan.</p>
+          </div>
+
+        </div>
+
+        <ul class="worldwide-list" data-reveal>
+          <li>Global shipping lines and carriers</li>
+          <li>Customs brokerage at Mombasa, Mogadishu &amp; Bosaso</li>
+          <li>Full documentation — bills of lading, certificates of origin, permits, declarations</li>
+          <li>Customs valuation and duty classification</li>
+          <li>Regulatory compliance and permit applications</li>
+          <li>Inland transport — port to warehouse, warehouse to customer</li>
+          <li>Warehousing, consolidation and groupage</li>
+          <li>Cold chain when needed — temperature-controlled logistics</li>
+          <li>Real-time tracking and status updates</li>
+          <li>Shipment approval — port leaders and official sign-off</li>
+          <li>Import clearance and export clearance</li>
+          <li>Support for new businesses entering the Kenya &amp; Somali markets</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TRUCK BAND (before form) ============ -->
+    <section class="truck-band" aria-labelledby="truck-title">
+      <div class="truck-band-media">
+        <img src="https://images.unsplash.com/photo-1636285002737-07940ebe7321?q=80&w=1175&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1200" height="1400" loading="lazy" decoding="async"
+             alt="A truck being loaded at a logistics warehouse">
+      </div>
+      <div class="truck-band-copy">
+        <p class="eyebrow"><span class="eyebrow-index">06</span> Ready When You Are</p>
+        <h2 id="truck-title">Your goods. <em>Our responsibility.</em></h2>
+        <p>From the port to your door. Whether it is a single container or a full supply chain, we handle the entire journey &mdash; and we keep you updated at every step.</p>
+        <p>Tell us what you need to move, where it is going, and when it needs to get there. We will tell you exactly what it will take &mdash; the permits, the timelines, the costs, the risks &mdash; and then we make it happen.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> Ship with Us</p>
+          <h2 id="contact-title" class="section-title">Let's Move Your Cargo.</h2>
+          <p class="lead">Tell us what you need to move, where it is going, and when it needs to get there. We will come back with availability, timelines and next steps.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Service</dt>
+              <dd>Select the relevant service in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Logistics Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Service / Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Import Clearance — Mombasa">Import Clearance — Mombasa</option>
+                  <option value="Import Clearance — Mogadishu">Import Clearance — Mogadishu</option>
+                  <option value="Import Clearance — Bosaso">Import Clearance — Bosaso</option>
+                  <option value="Export — Worldwide">Export — Worldwide</option>
+                  <option value="Documentation &amp; Permits">Documentation &amp; Permits</option>
+                  <option value="Shipment Approval / Port Leaders">Shipment Approval / Port Leaders</option>
+                  <option value="New to Kenya Market">New to Kenya Market</option>
+                  <option value="New to Somali Market">New to Somali Market</option>
+                  <option value="Inland Transport">Inland Transport</option>
+                  <option value="General Logistics Enquiry">General Logistics Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Shipment Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us what you need to move, where it is going, and when it needs to get there" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Logistics team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#home" aria-label="AM Logistics — home">
+            <img class="brand-mark" src="/logistics-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Logistics</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals and worldwide shipping. The local expert for the Kenya and Somali markets. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Logistics</h3>
+          <ul>
+            <li><a href="#ports">Mombasa</a></li>
+            <li><a href="#ports">Mogadishu</a></li>
+            <li><a href="#ports">Bosaso</a></li>
+            <li><a href="#challenges">Challenges &amp; Solutions</a></li>
+            <li><a href="#worldwide">Worldwide Import &amp; Export</a></li>
+            <li><a href="#contact">Ship with Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Group Divisions</h3>
+          <ul>
+            <li><a href="https://construction.am-internationalgroup.com">AM Construction</a></li>
+            <li><a href="https://marketing.am-internationalgroup.com">AM Marketing</a></li>
+            <li><a href="https://tourism.am-internationalgroup.com">AM Tourism</a></li>
+            <li><a href="https://properties.am-internationalgroup.com">AM Properties</a></li>
+            <li><a href="https://fmcg.am-internationalgroup.com">AM FMCG &amp; Commodities</a></li>
+            <li><a href="https://manpower.am-internationalgroup.com">AM Manpower</a></li>
+            <li><a href="https://investments.am-internationalgroup.com">AM Investments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
