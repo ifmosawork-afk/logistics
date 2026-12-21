@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AM Logistics | Import &amp; Export via Mombasa, Mogadishu &amp; Bosaso Ports</title>
-  <meta name="description" content="AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals, and worldwide shipping. The local expert for the Kenya and Somali markets.">
+  <title>AM Logistics | Import &amp; Export via Sea Ports &amp; Air Freight — Mombasa, Mogadishu, Bosaso &amp; Beyond</title>
+  <meta name="description" content="AM Logistics handles sea freight and air freight through Mombasa, Mogadishu and Bosaso ports, and five major airports — documentation, customs, permits, approvals and worldwide shipping.">
   <link rel="canonical" href="https://logistics.am-internationalgroup.com/">
   <meta name="theme-color" content="#0e0e10">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AM Logistics">
-  <meta property="og:title" content="AM Logistics | Import &amp; Export via Mombasa, Mogadishu &amp; Bosaso">
-  <meta property="og:description" content="Import & export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals and worldwide shipping.">
+  <meta property="og:title" content="AM Logistics | Sea Ports &amp; Air Freight — Mombasa, Mogadishu, Bosaso">
+  <meta property="og:description" content="Sea and air freight through Mombasa, Mogadishu, Bosaso ports and five major airports — documentation, customs, permits and approvals.">
   <meta property="og:url" content="https://logistics.am-internationalgroup.com/">
   <meta property="og:image" content="https://logistics.am-internationalgroup.com/logistics-logo.webp">
   <meta property="og:image:alt" content="AM Logistics logo">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AM Logistics | Import &amp; Export via Mombasa, Mogadishu &amp; Bosaso">
-  <meta name="twitter:description" content="Import & export worldwide — the local expert for the Kenya and Somali markets.">
+  <meta name="twitter:title" content="AM Logistics | Sea Ports &amp; Air Freight">
+  <meta name="twitter:description" content="Sea and air freight through Mombasa, Mogadishu, Bosaso ports and five major airports.">
   <meta name="twitter:image" content="https://logistics.am-internationalgroup.com/logistics-logo.webp">
 
   <link rel="icon" type="image/webp" href="/logistics-logo.webp">
@@ -74,6 +74,94 @@
       margin: 0;
     }
 
+    /* Air Freight — feature block */
+    .airport-feature {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      margin-bottom: 3rem;
+      align-items: center;
+    }
+    .airport-feature-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #000;
+    }
+    .airport-feature-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.7);
+    }
+    .airport-feature-copy h3 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.4vw, 2rem);
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+      line-height: 1.15;
+    }
+    .airport-feature-copy p {
+      color: var(--text-muted);
+      margin: 0 0 0.9rem;
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+    .airport-feature-copy p:last-child { margin-bottom: 0; }
+
+    /* Air Freight — airport cards */
+    .airport-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    .airport {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .airport:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .airport-country {
+      display: inline-block;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      background: var(--burgundy);
+      color: var(--silver-light);
+      border-radius: 2px;
+      margin-bottom: 1rem;
+    }
+    .airport-name {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 0.3rem;
+    }
+    .airport-code {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin: 0 0 0.8rem;
+    }
+    .airport p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
     /* Challenges & Solutions */
     .challenges {
       border: 1px solid var(--line);
@@ -85,9 +173,7 @@
       border-bottom: 1px solid var(--line);
     }
     .challenge:last-child { border-bottom: none; }
-    .challenge > div {
-      padding: 1.7rem 1.8rem;
-    }
+    .challenge > div { padding: 1.7rem 1.8rem; }
     .challenge > div:first-child {
       background: rgba(76, 15, 26, 0.18);
       border-right: 1px solid var(--line);
@@ -207,6 +293,8 @@
 
     @media (max-width: 1024px) {
       .port-grid { grid-template-columns: 1fr; }
+      .airport-feature { grid-template-columns: 1fr; }
+      .airport-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .worldwide-grid,
       .worldwide-list { grid-template-columns: 1fr; }
       .truck-band {
@@ -217,6 +305,7 @@
       .truck-band-media img { position: relative; }
     }
     @media (max-width: 720px) {
+      .airport-grid { grid-template-columns: 1fr; }
       .challenge { grid-template-columns: 1fr; }
       .challenge > div:first-child {
         border-right: none;
@@ -240,7 +329,7 @@
     "name": "AM Logistics",
     "url": "https://logistics.am-internationalgroup.com/",
     "logo": "https://logistics.am-internationalgroup.com/logistics-logo.webp",
-    "description": "AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals and worldwide shipping.",
+    "description": "AM Logistics handles sea freight and air freight through Mombasa, Mogadishu and Bosaso ports, and five major airports — documentation, customs, permits, approvals and worldwide shipping.",
     "email": "info@am-internationalgroup.com",
     "telephone": "+44 7943 146345",
     "address": {
@@ -260,9 +349,14 @@
       { "@type": "Country", "name": "Somalia" }
     ],
     "makesOffer": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Import Clearance — Mombasa" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Import Clearance — Mogadishu" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Import Clearance — Bosaso" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sea Freight — Mombasa Port" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sea Freight — Mogadishu Port" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sea Freight — Bosaso Port" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Freight — Moi International Airport (Mombasa)" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Freight — Jomo Kenyatta International Airport (Nairobi)" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Freight — Garowe Airport" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Freight — Aden Adde International Airport (Mogadishu)" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Freight — Bender Qassim International Airport (Bosaso)" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Export Documentation & Approvals" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Worldwide Shipping" } }
     ]
@@ -295,6 +389,7 @@
           <li><a class="nav-link" href="#home" data-section="home">Home</a></li>
           <li><a class="nav-link" href="#about" data-section="about">About</a></li>
           <li><a class="nav-link" href="#ports" data-section="ports">Ports</a></li>
+          <li><a class="nav-link" href="#air-freight" data-section="air-freight">Air Freight</a></li>
           <li><a class="nav-link" href="#challenges" data-section="challenges">Challenges</a></li>
           <li><a class="nav-link" href="#worldwide" data-section="worldwide">Worldwide</a></li>
           <li class="nav-cta">
@@ -325,11 +420,11 @@
         <div class="hero-copy">
           <p class="eyebrow">AM Logistics &middot; A Division of AM International Group</p>
           <h1 id="hero-title" class="hero-title">
-            <span class="line">Mombasa.</span>
-            <span class="line line-accent">Mogadishu. Bosaso.</span>
+            <span class="line">By Sea. By Air.</span>
+            <span class="line line-accent">Mombasa. Mogadishu. Bosaso.</span>
             <span class="line">We Move the World Through Africa.</span>
           </h1>
-          <p class="hero-lead">AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports &mdash; documentation, customs, approvals and worldwide shipping. The local expert for the Kenya and Somali markets.</p>
+          <p class="hero-lead">AM Logistics handles sea freight and air freight through Mombasa, Mogadishu and Bosaso ports, and five major airports &mdash; documentation, customs, permits, approvals and worldwide shipping.</p>
           <div class="hero-actions">
             <a class="btn btn-silver" href="#ports">Our Ports</a>
             <a class="btn btn-outline" href="#contact">Ship with Us</a>
@@ -340,7 +435,7 @@
           <div class="emblem-frame">
             <img src="/logistics-logo.webp" width="720" height="851" alt="AM Logistics logo">
           </div>
-          <figcaption>Import &middot; Export &middot; Clear</figcaption>
+          <figcaption>Sea &middot; Air &middot; Land</figcaption>
         </figure>
       </div>
 
@@ -352,8 +447,8 @@
     <!-- Sector band -->
     <div class="sector-band" aria-hidden="true">
       <div class="sector-track">
-        <span>Mombasa Port</span><span>Mogadishu Port</span><span>Bosaso Port</span><span>Import</span><span>Export</span><span>Customs</span><span>Documentation</span><span>Worldwide Shipping</span>
-        <span>Mombasa Port</span><span>Mogadishu Port</span><span>Bosaso Port</span><span>Import</span><span>Export</span><span>Customs</span><span>Documentation</span><span>Worldwide Shipping</span>
+        <span>Mombasa Port</span><span>Mogadishu Port</span><span>Bosaso Port</span><span>Moi Airport</span><span>Nairobi JKIA</span><span>Garowe Airport</span><span>Mogadishu Airport</span><span>Bender Qassim Airport</span><span>Import</span><span>Export</span><span>Customs</span><span>Documentation</span><span>Air Freight</span><span>Worldwide Shipping</span>
+        <span>Mombasa Port</span><span>Mogadishu Port</span><span>Bosaso Port</span><span>Moi Airport</span><span>Nairobi JKIA</span><span>Garowe Airport</span><span>Mogadishu Airport</span><span>Bender Qassim Airport</span><span>Import</span><span>Export</span><span>Customs</span><span>Documentation</span><span>Air Freight</span><span>Worldwide Shipping</span>
       </div>
     </div>
 
@@ -367,23 +462,23 @@
                  alt="Shipping containers stacked at a port">
           </div>
           <div class="about-plate" aria-hidden="true">
-            <span class="plate-label">Ports served</span>
-            <span class="plate-number">03</span>
-            <span class="plate-label">Mombasa &middot; Mogadishu &middot; Bosaso</span>
+            <span class="plate-label">Ports + airports</span>
+            <span class="plate-number">08</span>
+            <span class="plate-label">Mombasa &middot; Mogadishu &middot; Bosaso &amp; more</span>
           </div>
         </div>
 
         <div class="about-copy" data-reveal>
           <p class="eyebrow"><span class="eyebrow-index">01</span> About AM Logistics</p>
           <h2 id="about-title" class="section-title">The local expert for the <em>Kenya and Somali</em> markets.</h2>
-          <p class="lead">We do import and export help for Mombasa port, Mogadishu port and Bosaso port. Businesses who are new to the Kenya and Somali market will need a local expert &mdash; and that is us, because the bureaucracy here is like nothing else in the world.</p>
-          <p>From the first document to the final delivery, we handle the whole journey. We know the port officials, the customs procedures and the shortcuts that only come from being based here. If your goods need to come into East Africa or go out of it, we make it happen.</p>
+          <p class="lead">We do import and export help for Mombasa port, Mogadishu port and Bosaso port &mdash; and by air through five major airports. Businesses who are new to the Kenya and Somali market will need a local expert &mdash; and that is us, because the bureaucracy here is like nothing else in the world.</p>
+          <p>From the first document to the final delivery, we handle the whole journey. We know the port officials, the customs procedures and the shortcuts that only come from being based here. If your goods need to come into East Africa or go out of it, by sea or by air, we make it happen.</p>
 
           <ul class="pillars" aria-label="What AM Logistics does">
+            <li>Sea</li>
+            <li>Air</li>
             <li>Import</li>
             <li>Export</li>
-            <li>Customs</li>
-            <li>Documentation</li>
             <li>Worldwide</li>
           </ul>
 
@@ -400,7 +495,7 @@
     <section class="section divisions" id="ports" aria-labelledby="ports-title">
       <div class="container">
         <header class="section-head section-head--stacked" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-index">02</span> Ports We Serve</p>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Sea Ports</p>
           <h2 id="ports-title" class="section-title">Three ports, <em>one trusted partner</em>.</h2>
           <p class="section-intro">We handle import and export through three major East African ports &mdash; each with its own officials, procedures and rhythms.</p>
         </header>
@@ -429,11 +524,76 @@
       </div>
     </section>
 
-    <!-- ============ CHALLENGES & SOLUTIONS ============ -->
-    <section class="section about" id="challenges" aria-labelledby="challenges-title">
+    <!-- ============ AIR FREIGHT ============ -->
+    <section class="section about" id="air-freight" aria-labelledby="air-freight-title">
       <div class="container">
         <header class="section-head section-head--stacked" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-index">03</span> Challenges &amp; Solutions</p>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Air Freight</p>
+          <h2 id="air-freight-title" class="section-title">Five airports, <em>one trusted partner</em>.</h2>
+          <p class="section-intro">We handle air freight clearance, documentation and permits through five major East African airports &mdash; from Mombasa and Nairobi to Garowe, Mogadishu and Bosaso.</p>
+        </header>
+
+        <!-- Feature: freight cargo image + intro -->
+        <div class="airport-feature" data-reveal>
+          <div class="airport-feature-media">
+            <img src="https://plus.unsplash.com/premium_photo-1661919652884-84fac154ffbc?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="1171" height="878" loading="lazy" decoding="async"
+                 alt="Air freight cargo being loaded">
+          </div>
+          <div class="airport-feature-copy">
+            <h3>Air cargo clearance, documentation &amp; permits</h3>
+            <p>Whether it arrives by sea or by air, the same challenge applies: getting it through. We handle air freight clearance, documentation and permits at all five airports &mdash; so your cargo moves quickly, cleanly, and without the delays that come from a missing document.</p>
+            <p>From the moment your cargo lands to the moment it leaves the airport, we are on the ground making sure the paperwork is right, the approvals are in place, and the cargo keeps moving.</p>
+          </div>
+        </div>
+
+        <!-- Airport cards -->
+        <div class="airport-grid" data-reveal>
+
+          <article class="airport">
+            <span class="airport-country">Kenya</span>
+            <h3 class="airport-name">Moi International Airport</h3>
+            <p class="airport-code">MBA &middot; Mombasa</p>
+            <p>Main coastal airport for Mombasa and the Kenyan coast. We handle air freight clearance, documentation, permits and customs for cargo arriving at or leaving Mombasa by air.</p>
+          </article>
+
+          <article class="airport">
+            <span class="airport-country">Kenya</span>
+            <h3 class="airport-name">Jomo Kenyatta International Airport</h3>
+            <p class="airport-code">NBO &middot; Nairobi</p>
+            <p>Kenya's busiest airport and the main hub for international air freight. We handle clearance, documentation, permits and cargo handling through JKIA &mdash; Kenya's gateway to the world.</p>
+          </article>
+
+          <article class="airport">
+            <span class="airport-country">Somalia</span>
+            <h3 class="airport-name">Garowe Airport</h3>
+            <p class="airport-code">GGR &middot; Puntland</p>
+            <p>Main airport for the Puntland region. We handle air freight clearance, documentation, permits and customs for cargo arriving at or leaving Garowe.</p>
+          </article>
+
+          <article class="airport">
+            <span class="airport-country">Somalia</span>
+            <h3 class="airport-name">Aden Adde International Airport</h3>
+            <p class="airport-code">MGQ &middot; Mogadishu</p>
+            <p>Somalia's main international airport. We handle air freight clearance, documentation, permits and customs for cargo arriving at or leaving Mogadishu.</p>
+          </article>
+
+          <article class="airport">
+            <span class="airport-country">Somalia</span>
+            <h3 class="airport-name">Bender Qassim International Airport</h3>
+            <p class="airport-code">BSA &middot; Bosaso</p>
+            <p>Northern Somalia's main airport. We handle air freight clearance, documentation, permits and customs for cargo arriving at or leaving Bosaso.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHALLENGES & SOLUTIONS ============ -->
+    <section class="section divisions" id="challenges" aria-labelledby="challenges-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Challenges &amp; Solutions</p>
           <h2 id="challenges-title" class="section-title">The bureaucracy is like <em>nothing else</em>. We handle it.</h2>
           <p class="section-intro">The Kenya and Somali markets are complex &mdash; but they are not hard when you know the process. Here are the challenges businesses face, and how we solve them.</p>
         </header>
@@ -444,7 +604,7 @@
             <div>
               <span class="challenge-label">Challenge</span>
               <h3>Documentation &amp; paperwork</h3>
-              <p>Bills of lading, certificates of origin, invoices, packing lists, permits &mdash; one missing document can stop your entire shipment at the port.</p>
+              <p>Bills of lading, certificates of origin, invoices, packing lists, permits &mdash; one missing document can stop your entire shipment at the port or airport.</p>
             </div>
             <div>
               <span class="challenge-label">Our solution</span>
@@ -456,13 +616,13 @@
           <div class="challenge">
             <div>
               <span class="challenge-label">Challenge</span>
-              <h3>Port bureaucracy &amp; approvals</h3>
+              <h3>Port &amp; airport bureaucracy</h3>
               <p>Getting your shipment approved can feel impossible if you do not know the right people, the right sequence and the right offices.</p>
             </div>
             <div>
               <span class="challenge-label">Our solution</span>
-              <h3>We work with port leaders</h3>
-              <p>We work closely with port leaders at all three ports to ensure your cargo is processed smoothly. Those relationships took years to build &mdash; you benefit from day one.</p>
+              <h3>We work with port &amp; airport leaders</h3>
+              <p>We work closely with port leaders and airport officials to ensure your cargo is processed smoothly. Those relationships took years to build &mdash; you benefit from day one.</p>
             </div>
           </div>
 
@@ -508,13 +668,13 @@
           <div class="challenge">
             <div>
               <span class="challenge-label">Challenge</span>
-              <h3>Inland transport from port</h3>
-              <p>Clearing your cargo is only half the job &mdash; getting it from the port to your warehouse or customer is the other half.</p>
+              <h3>Inland transport from port or airport</h3>
+              <p>Clearing your cargo is only half the job &mdash; getting it from the port or airport to your warehouse or customer is the other half.</p>
             </div>
             <div>
               <span class="challenge-label">Our solution</span>
-              <h3>Port to door, arranged by us</h3>
-              <p>We arrange trucks, paperwork and delivery &mdash; from vessel discharge to your final destination, with updates at every stage.</p>
+              <h3>Port or airport to door, arranged by us</h3>
+              <p>We arrange trucks, paperwork and delivery &mdash; from vessel discharge or cargo release to your final destination, with updates at every stage.</p>
             </div>
           </div>
 
@@ -549,13 +709,13 @@
     </section>
 
     <!-- ============ SHIPMENT APPROVAL ============ -->
-    <section class="section divisions" id="approval" aria-labelledby="approval-title">
+    <section class="section about" id="approval" aria-labelledby="approval-title">
       <div class="container about-grid">
         <div class="about-copy" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-index">04</span> Getting Your Shipment Approved</p>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Getting Your Shipment Approved</p>
           <h2 id="approval-title" class="section-title">We work with <em>port leaders</em>.</h2>
           <p class="lead">Getting your shipment approved is where most shipments fail. We make sure yours does not.</p>
-          <p>We work closely with port leaders at Mombasa, Mogadishu and Bosaso to ensure your cargo is processed smoothly. We ensure the right documentation and handle all hurdles on your behalf &mdash; from the first submission through to final release.</p>
+          <p>We work closely with port leaders at Mombasa, Mogadishu and Bosaso &mdash; and with airport officials at all five airports &mdash; to ensure your cargo is processed smoothly. We ensure the right documentation and handle all hurdles on your behalf, from the first submission through to final release.</p>
           <p>The result is simple: your cargo gets through, faster, with fewer problems, and you do not have to chase a single official or fill in a single form.</p>
 
           <div class="about-contact">
@@ -580,12 +740,12 @@
     </section>
 
     <!-- ============ WORLDWIDE ============ -->
-    <section class="section about" id="worldwide" aria-labelledby="worldwide-title">
+    <section class="section divisions" id="worldwide" aria-labelledby="worldwide-title">
       <div class="container">
         <header class="section-head section-head--stacked" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-index">05</span> Worldwide Import &amp; Export</p>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> Worldwide Import &amp; Export</p>
           <h2 id="worldwide-title" class="section-title">We export worldwide. <em>We import worldwide.</em></h2>
-          <p class="section-intro">Whether you are a new business or an experienced trader, we ensure your supply lines run smoothly. From Mombasa to Mogadishu to Bosaso &mdash; and from any port in the world to any of them.</p>
+          <p class="section-intro">Whether you are a new business or an experienced trader, we ensure your supply lines run smoothly. From Mombasa to Mogadishu to Bosaso &mdash; and from any port or airport in the world to any of them.</p>
         </header>
 
         <div class="worldwide-grid" data-reveal>
@@ -610,23 +770,24 @@
 
           <div class="worldwide-block">
             <h3>Where we operate</h3>
-            <p>We are based in Kenya and Somalia, and we are connected to shipping lines, customs authorities, hauliers, warehouses and inspection bodies across the region. Our network is our advantage &mdash; and it is yours when you work with us.</p>
-            <p>Wherever your cargo needs to go, we have a route, a partner and a plan.</p>
+            <p>We are based in Kenya and Somalia, and we are connected to shipping lines, airlines, customs authorities, hauliers, warehouses and inspection bodies across the region. Our network is our advantage &mdash; and it is yours when you work with us.</p>
+            <p>Wherever your cargo needs to go &mdash; by sea or by air &mdash; we have a route, a partner and a plan.</p>
           </div>
 
         </div>
 
         <ul class="worldwide-list" data-reveal>
-          <li>Global shipping lines and carriers</li>
-          <li>Customs brokerage at Mombasa, Mogadishu &amp; Bosaso</li>
-          <li>Full documentation — bills of lading, certificates of origin, permits, declarations</li>
+          <li>Global shipping lines and air freight carriers</li>
+          <li>Customs brokerage at Mombasa, Mogadishu &amp; Bosaso ports</li>
+          <li>Customs brokerage at all five airports</li>
+          <li>Full documentation — bills of lading, air waybills, certificates of origin, permits, declarations</li>
           <li>Customs valuation and duty classification</li>
           <li>Regulatory compliance and permit applications</li>
-          <li>Inland transport — port to warehouse, warehouse to customer</li>
+          <li>Inland transport — port or airport to warehouse, warehouse to customer</li>
           <li>Warehousing, consolidation and groupage</li>
           <li>Cold chain when needed — temperature-controlled logistics</li>
           <li>Real-time tracking and status updates</li>
-          <li>Shipment approval — port leaders and official sign-off</li>
+          <li>Shipment approval — port &amp; airport leaders and official sign-off</li>
           <li>Import clearance and export clearance</li>
           <li>Support for new businesses entering the Kenya &amp; Somali markets</li>
         </ul>
@@ -641,9 +802,9 @@
              alt="A truck being loaded at a logistics warehouse">
       </div>
       <div class="truck-band-copy">
-        <p class="eyebrow"><span class="eyebrow-index">06</span> Ready When You Are</p>
+        <p class="eyebrow"><span class="eyebrow-index">07</span> Ready When You Are</p>
         <h2 id="truck-title">Your goods. <em>Our responsibility.</em></h2>
-        <p>From the port to your door. Whether it is a single container or a full supply chain, we handle the entire journey &mdash; and we keep you updated at every step.</p>
+        <p>From the port or airport to your door. Whether it is a single container or a full supply chain, we handle the entire journey &mdash; and we keep you updated at every step.</p>
         <p>Tell us what you need to move, where it is going, and when it needs to get there. We will tell you exactly what it will take &mdash; the permits, the timelines, the costs, the risks &mdash; and then we make it happen.</p>
       </div>
     </section>
@@ -652,7 +813,7 @@
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container contact-grid">
         <div class="contact-copy" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-index">07</span> Ship with Us</p>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> Ship with Us</p>
           <h2 id="contact-title" class="section-title">Let's Move Your Cargo.</h2>
           <p class="lead">Tell us what you need to move, where it is going, and when it needs to get there. We will come back with availability, timelines and next steps.</p>
 
@@ -712,9 +873,14 @@
               <div class="select-wrap">
                 <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
                   <option value="">Select Enquiry Type</option>
-                  <option value="Import Clearance — Mombasa">Import Clearance — Mombasa</option>
-                  <option value="Import Clearance — Mogadishu">Import Clearance — Mogadishu</option>
-                  <option value="Import Clearance — Bosaso">Import Clearance — Bosaso</option>
+                  <option value="Sea Freight — Mombasa Port">Sea Freight — Mombasa Port</option>
+                  <option value="Sea Freight — Mogadishu Port">Sea Freight — Mogadishu Port</option>
+                  <option value="Sea Freight — Bosaso Port">Sea Freight — Bosaso Port</option>
+                  <option value="Air Freight — Moi International Airport (Mombasa)">Air Freight — Moi International Airport (Mombasa)</option>
+                  <option value="Air Freight — Jomo Kenyatta International Airport (Nairobi)">Air Freight — Jomo Kenyatta International Airport (Nairobi)</option>
+                  <option value="Air Freight — Garowe Airport">Air Freight — Garowe Airport</option>
+                  <option value="Air Freight — Aden Adde International Airport (Mogadishu)">Air Freight — Aden Adde International Airport (Mogadishu)</option>
+                  <option value="Air Freight — Bender Qassim International Airport (Bosaso)">Air Freight — Bender Qassim International Airport (Bosaso)</option>
                   <option value="Export — Worldwide">Export — Worldwide</option>
                   <option value="Documentation &amp; Permits">Documentation &amp; Permits</option>
                   <option value="Shipment Approval / Port Leaders">Shipment Approval / Port Leaders</option>
@@ -767,15 +933,14 @@
               <span class="brand-sub">Group</span>
             </span>
           </a>
-          <p>AM Logistics handles import and export through Mombasa, Mogadishu and Bosaso ports — documentation, customs, approvals and worldwide shipping. The local expert for the Kenya and Somali markets. A division of AM International Group.</p>
+          <p>AM Logistics handles sea freight and air freight through Mombasa, Mogadishu and Bosaso ports, and five major airports — documentation, customs, permits, approvals and worldwide shipping. The local expert for the Kenya and Somali markets. A division of AM International Group.</p>
         </div>
 
         <div class="footer-col">
           <h3 class="footer-heading">Logistics</h3>
           <ul>
-            <li><a href="#ports">Mombasa</a></li>
-            <li><a href="#ports">Mogadishu</a></li>
-            <li><a href="#ports">Bosaso</a></li>
+            <li><a href="#ports">Sea Ports</a></li>
+            <li><a href="#air-freight">Air Freight</a></li>
             <li><a href="#challenges">Challenges &amp; Solutions</a></li>
             <li><a href="#worldwide">Worldwide Import &amp; Export</a></li>
             <li><a href="#contact">Ship with Us</a></li>
